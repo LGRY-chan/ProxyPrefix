@@ -1,0 +1,21 @@
+ProxyPrefix Project .gitignore
+Java & Build Artifacts
+*.class *.log *.jar *.war *.ear *.zip *.tar.gz *.rar
+
+Gradle
+.gradle/ build/
+
+Maven
+target/
+
+IDE - IntelliJ IDEA
+.idea/ *.iml *.iws out/
+
+IDE - Eclipse
+.settings/ .project .classpath .factorypath
+
+IDE - VS Code
+.vscode/
+
+OS Files
+.DS_Store Thumbs.db
